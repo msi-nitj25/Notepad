@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MY FIRST PROJECT</title>
+<link rel="stylesheet" href="stylesheet_L1.css">
+
+<style>
+    h1{
+    color: blue;
+    text-align: center;
+    text-decoration:black overline underline;
+    }
+    img{
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+    display: block;
+    margin:0 auto;
+    }
+    h2{
+    color: rgba(35, 17, 232, 0.895);
+    }
+    #mmm{
+    text-align: center;
+    }
+</style>
+
+</head>
+<body>
+  
+</body>
+</html>
+<body>
+    <hr><H1>MY TECHNICAL PROFILE</H1><hr>
+    <IMG SRC="unnamed.jpg" alt="shahid" class="profile-image">
+        <H2 align="center">Md Shahid Iqubal </H2>
+        <H3 align="center">B.TECH IT || ROLL NO. 25124061 || SEMESTER-III</H3><hr>
+    <DIV>
+        <H2>ABOUT ME</H2>
+        <P>Hi! I am Md Shahid Iqubal, a B.Tech information technology student.
+        I am interested in coding and technology.
+        I enjoy learning new programming languages.
+        My hobbies are listening to music and playing games like cricket and football.
+        I chose Computer Science because I like computers and problem solving.
+        My goal is to become a successful software engineer.
+        I believe in learning and improving every day.</P>
+    </DIV><hr>
+    <DIV>
+        <H2>TECHNICAL SKILLS</H2>
+        <UL>
+            <LI>Programming Languages: C, C++,Python</LI>
+            <LI>Web Development: HTML, CSS, JavaScript</LI>
+            <LI>Database Management: MySQL</LI>
+            <LI>Operating Systems: Windows</LI>
+        </UL>
+    </DIV><hr>
+    <DIV>
+        <H2>LEARNING ROADMAP</H2>
+        <OL>
+            <LI>HTML</LI>
+            <LI>CSS</LI>
+            <LI>JavaScript</LI>
+            <LI>REACT</LI>
+        </OL>
+    </DIV><hr>
+    <DIV>
+        <H2>ACADEMIC DETAILS</H2>
+        <UL>
+            <LI><B>Current Semester:</B> III</LI>
+            <LI><B>Branch:</B> Information Technology</LI>
+            <LI><B>COLLEGE:</B> NIT JALANDHAR</LI>
+            <LI><B>CGPA:</B> 7.6/10</LI>
+        </UL>
+    </DIV><hr>
+    <DIV>
+        <H2>MY PROJECTS</H2>
+        <H4>PROJECT 1: PERSONAL PORTFOLIO WEBSITE</H4>
+        <P>I MADE MY RESPONSIVE PERSONAL PORFOLIO WEBSITE USING HTML AND CSS</P>
+        <H4>PROJECT 2: APP CLONE </H4>
+        <P>I AM WORKING ON BUILDING CLONE OF AMAZON'S FRONTEND </P>
+    </DIV><hr>
+     <DIV>
+        <H2>ACHIEVEMENTS</H2>
+        <UL>
+            <LI><B>JEE MAINS:</B> 98.93 %ILE</LI>
+            <LI><B>JEE ADVANCED:</B> AIR 21K</LI>
+            <LI><B>SPORT:</B> CRICKET AND FOOTBALL SCHOOL LEVEL</LI>
+        </UL>
+    </DIV><hr>
+    <DIV>
+        <H2>FAVORITE RESOURCE</H2>
+        <UL>
+            <LI><A HREF="https://www.w3schools.com/" TARGET="_blank" rel="noopener">W3Schools</A></LI>
+            <LI><A HREF="https://developer.mozilla.org/" TARGET="_blank" rel="noopener">MDN Web Docs</A></LI>
+            <LI><A HREF="https://stackoverflow.com/" TARGET="_blank" rel="noopener">Stack Overflow</A></LI>
+        </UL>
+    </DIV><hr>
+    <DIV>
+        <H2>MY MOTTO</H2>
+        <P id="mmm"><X style="color: blue;">" CODE. </X><X style="color: rgb(217, 29, 19);">LEARN. </X><X style="color: rgb(6, 123, 147);">BUILT. <X><X style="color: rgb(235, 11, 142);">REPEAT "" </X>
+    </DIV><hr>
+
+</body>
+</html>
